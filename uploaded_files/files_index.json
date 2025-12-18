@@ -1,0 +1,137 @@
+{
+  "documents": [],
+  "tables_parsed": [],
+  "tables_source_info": [],
+  "images": [
+    {
+      "original_name": "bombeiro civil mockup png",
+      "file_name": "bombeiro civil mockup png.png",
+      "file_path": "/workspace/fox_personalizados/public/images/bombeiro civil mockup png.png",
+      "rel_path": "images/bombeiro civil mockup png.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "camisa nova primo vini[",
+      "file_name": "camisa nova primo vini[.png",
+      "file_path": "/workspace/fox_personalizados/public/images/camisa nova primo vini[.png",
+      "rel_path": "images/camisa nova primo vini[.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "CUIDADOR DE IDOSOS MOCKUP PRETO",
+      "file_name": "CUIDADOR DE IDOSOS MOCKUP PRETO.png",
+      "file_path": "/workspace/fox_personalizados/public/images/CUIDADOR DE IDOSOS MOCKUP PRETO.png",
+      "rel_path": "images/CUIDADOR DE IDOSOS MOCKUP PRETO.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "ENFERMAGEM MARCELA",
+      "file_name": "ENFERMAGEM MARCELA.png",
+      "file_path": "/workspace/fox_personalizados/public/images/ENFERMAGEM MARCELA.png",
+      "rel_path": "images/ENFERMAGEM MARCELA.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "mockup adm feminina",
+      "file_name": "mockup adm feminina.png",
+      "file_path": "/workspace/fox_personalizados/public/images/mockup adm feminina.png",
+      "rel_path": "images/mockup adm feminina.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "mockup docinho branco academia simples",
+      "file_name": "mockup docinho branco academia simples.png",
+      "file_path": "/workspace/fox_personalizados/public/images/mockup docinho branco academia simples.png",
+      "rel_path": "images/mockup docinho branco academia simples.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "mockup enfermagem personalizado preto",
+      "file_name": "mockup enfermagem personalizado preto.png",
+      "file_path": "/workspace/fox_personalizados/public/images/mockup enfermagem personalizado preto.png",
+      "rel_path": "images/mockup enfermagem personalizado preto.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "mockup enfermagem preto personalizado v2",
+      "file_name": "mockup enfermagem preto personalizado v2.png",
+      "file_path": "/workspace/fox_personalizados/public/images/mockup enfermagem preto personalizado v2.png",
+      "rel_path": "images/mockup enfermagem preto personalizado v2.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "mockup masculino adm",
+      "file_name": "mockup masculino adm.png",
+      "file_path": "/workspace/fox_personalizados/public/images/mockup masculino adm.png",
+      "rel_path": "images/mockup masculino adm.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "mockup primo vini final",
+      "file_name": "mockup primo vini final.png",
+      "file_path": "/workspace/fox_personalizados/public/images/mockup primo vini final.png",
+      "rel_path": "images/mockup primo vini final.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "simples enfermagem seu nome personalizada branca",
+      "file_name": "simples enfermagem seu nome personalizada branca.png",
+      "file_path": "/workspace/fox_personalizados/public/images/simples enfermagem seu nome personalizada branca.png",
+      "rel_path": "images/simples enfermagem seu nome personalizada branca.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "thais final",
+      "file_name": "thais final.png",
+      "file_path": "/workspace/fox_personalizados/public/images/thais final.png",
+      "rel_path": "images/thais final.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "TINA CAMISA",
+      "file_name": "TINA CAMISA.png",
+      "file_path": "/workspace/fox_personalizados/public/images/TINA CAMISA.png",
+      "rel_path": "images/TINA CAMISA.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "WhatsApp Image 2025-11-14 at 12.54.05",
+      "file_name": "WhatsApp Image 2025-11-14 at 12.54.05.jpeg",
+      "file_path": "/workspace/fox_personalizados/public/images/WhatsApp Image 2025-11-14 at 12.54.05.jpeg",
+      "rel_path": "images/WhatsApp Image 2025-11-14 at 12.54.05.jpeg",
+      "file_type": "jpeg",
+      "category": "images"
+    },
+    {
+      "original_name": "fox certo",
+      "file_name": "fox certo.jpeg",
+      "file_path": "/workspace/fox_personalizados/public/images/fox certo.jpeg",
+      "rel_path": "images/fox certo.jpeg",
+      "file_type": "jpeg",
+      "category": "images"
+    }
+  ],
+  "summary": {
+    "total_files": 15,
+    "by_category": {
+      "documents": 0,
+      "tables_parsed": 0,
+      "tables_source_info": 0,
+      "images": 15
+    },
+    "processing_time": null
+  }
+}
